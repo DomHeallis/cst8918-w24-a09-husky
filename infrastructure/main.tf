@@ -14,6 +14,6 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "example" {
-  name     = 
+  name     = "rg-husky-demo"
   location = "East US"
 }
